@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10102d">
+  <title>Annual Day Live | DPS Nadergul</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="dashboard">
+  <header class="topbar">
+    <div class="school-mark">DPS</div>
+    <div class="school-brand"><div class="school-name">Delhi Public School</div><div class="school-place">NADERGUL</div></div>
+    <div class="event-brand"><span class="brand-kicker">DPS NADERGUL PRESENTS</span><strong id="eventTitle">ANNUAL DAY 2027</strong><span class="brand-tagline" id="tagline">Celebrating Talent • Creativity • Excellence</span></div>
+  </header>
+  <section class="main-row">
+    <article class="current-card panel">
+      <div class="eyebrow"><span class="pulse"></span> NOW ON STAGE</div>
+      <div class="event-content"><div class="photo-wrap"><img id="currentPhoto" alt="Current Annual Day performance" hidden><div class="photo-placeholder" id="currentPlaceholder">✦</div></div>
+        <div class="event-copy"><div class="overline">CURRENT PERFORMANCE</div><h1 id="currentName">Loading live event…</h1><div class="category-pill" id="currentCategory"></div></div>
+      </div>
+    </article>
+    <aside class="timer-card panel"><div class="eyebrow">TIME REMAINING</div><div id="countdown" class="digits">--:--</div><div class="timer-caption" id="timerCaption">Awaiting the programme</div></aside>
+  </section>
+  <section class="upnext-row panel"><div class="next-symbol">NEXT</div><div class="next-details"><div class="overline">COMING UP</div><h2 id="nextName">Loading next event…</h2><div id="nextCategory" class="next-category"></div></div><div class="next-clock"><span>PROGRAMME TIMER</span><strong id="nextCountdown">--:--</strong></div><img id="nextPhoto" class="next-photo" alt="Next performance" hidden></section>
+  <section id="liveSection" class="live-section panel" hidden><div class="eyebrow">✦ WATCH THE CELEBRATION LIVE</div><div class="video-wrap"><iframe id="liveFrame" title="Annual Day live stream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></section>
+  <footer class="footer"><span>✦</span><strong>ANNUAL DAY</strong><span id="footerTagline">A celebration of every star</span><span>✦</span></footer>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="js/app.js"></script>
+</body></html>

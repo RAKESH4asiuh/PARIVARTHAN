@@ -1,0 +1,5 @@
+[
+  {"id":"welcome","name":"Welcome Address","category":"Opening Ceremony","durationSeconds":300,"image_url":"","show_grade":true},
+  {"id":"lamp","name":"Lighting of the Lamp","category":"Ceremony","durationSeconds":240,"image_url":"","show_grade":true},
+  {"id":"dance","name":"Cultural Performance","category":"Dance & Music","durationSeconds":600,"image_url":"","show_grade":true}
+]
