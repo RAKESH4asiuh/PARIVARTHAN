@@ -1,4 +1,4 @@
-# DPS Nadergul — Annual Day Live Portal
+# SWSS Shamshabad — Annual Day Live Portal
 
 A separate Annual Day live display and admin remote inspired by the UDAANOVA Sports Day portal.
 
